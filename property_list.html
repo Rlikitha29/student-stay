@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Available Properties - Student Stay</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Stay</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="property_list.html">Properties</a>
+            <a href="index.html#about">About Us</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero-section">
+            <h2>Available Student Accommodations</h2>
+            <p>Explore comfortable and affordable PGs near your college.</p>
+        </section>
+
+        <!-- Search and filter section -->
+        <section class="search-section">
+
+            <form class="search-form" id="searchForm">
+
+                <label for="city">City:</label>
+                <input type="text" id="city" placeholder="Enter city">
+
+                <label for="budget">Maximum Budget:</label>
+                <input type="number" id="budget" placeholder="Enter budget">
+
+                <label for="gender">Gender:</label>
+                <select id="gender">
+                    <option value="">All</option>
+                    <option value="Boys">Boys</option>
+                    <option value="Girls">Girls</option>
+                </select>
+
+                <button type="submit">Search</button>
+                <button type="reset" id="clearButton">Clear Filters</button>
+            </form>
+
+        </section>
+
+        <!-- Property listing section -->
+        <section class="properties">
+
+            <h2>All Available Properties</h2>
+
+            <div class="property-container">
+
+                <!-- Property 1 -->
+                <article class="property-card"
+                    data-city="Hyderabad"
+                    data-price="6000"
+                    data-gender="Boys">
+
+                    <img src="images/pg1.jpg" alt="Green Valley PG room">
+
+                    <div class="property-info">
+                        <h3>Green Valley PG</h3>
+                        <p>Location: Hyderabad</p>
+                        <p>Rent: ₹6,000/month</p>
+                        <p>Suitable for: Boys</p>
+
+                        <a href="property_detail.html?id=1" class="details-button">
+                            View Details
+                        </a>
+                    </div>
+
+                </article>
+
+                <!-- Property 2 -->
+                <article class="property-card"
+                    data-city="Hyderabad"
+                    data-price="7500"
+                    data-gender="Girls">
+
+                    <img src="images/pg2.jpg" alt="Sunshine Residency room">
+
+                    <div class="property-info">
+                        <h3>Sunshine Residency</h3>
+                        <p>Location: Hyderabad</p>
+                        <p>Rent: ₹7,500/month</p>
+                        <p>Suitable for: Girls</p>
+
+                        <a href="property_detail.html?id=2" class="details-button">
+                            View Details
+                        </a>
+                    </div>
+
+                </article>
+
+                <!-- Property 3 -->
+                <article class="property-card"
+                    data-city="Secunderabad"
+                    data-price="5500"
+                    data-gender="Boys">
+
+                    <img src="images/pg3.jpg" alt="Comfort Homes room">
+
+                    <div class="property-info">
+                        <h3>Comfort Homes</h3>
+                        <p>Location: Secunderabad</p>
+                        <p>Rent: ₹5,500/month</p>
+                        <p>Suitable for: Boys</p>
+
+                        <a href="property_detail.html?id=3" class="details-button">
+                            View Details
+                        </a>
+                    </div>
+
+                </article>
+
+            </div>
+
+            <!-- No results message -->
+            <p id="noResults" style="display: none;">
+                No properties found. Try changing your filters!
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Student Stay. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+
+</body>
+</html>
+

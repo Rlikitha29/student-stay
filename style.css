@@ -1,28 +1,64 @@
+
+/* General page styling */
+* {
+    box-sizing: border-box;
+}
+
 body {
+    margin: 0;
     background-color: #f5f7fa;
     font-family: Arial, sans-serif;
 }
+
+/* Header */
+header {
+    background-color: white;
+    padding-top: 10px;
+}
+
+h1 {
+    color: #1e3a5f;
+    text-align: center;
+}
+
 /* Navigation bar */
 nav {
     background-color: #1e3a5f;
     padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
 }
 
 /* Navigation links */
 nav a {
     color: white;
     text-decoration: none;
-    margin-right: 20px;
     font-size: 16px;
 }
 
-/* Main heading */
-h1 {
-    color: #1e3a5f;
-    text-align: center;
+nav a:hover {
+    color: #93c5fd;
 }
 
-/* Homepage heading */
+/* Hero section */
+.hero-section {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero-section h2 {
+    color: #2563eb;
+    font-size: 30px;
+}
+
+.hero-section p {
+    color: #444;
+    line-height: 1.6;
+}
+
+/* General headings */
 h2 {
     color: #2563eb;
 }
@@ -32,9 +68,64 @@ p {
     color: #444;
     line-height: 1.6;
 }
+
+/* Search section */
+.search-section {
+    padding: 10px 20px;
+}
+
+/* Search form */
+.search-form {
+    background-color: white;
+    padding: 25px;
+    margin: 10px auto 30px;
+    max-width: 1000px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* Search labels */
+.search-form label {
+    font-weight: bold;
+    color: #1e3a5f;
+}
+
+/* Input fields */
+.search-form input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    flex: 1;
+    min-width: 150px;
+}
+
+/* Search button */
+.search-form button {
+    background-color: #1e3a5f;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.search-form button:hover {
+    background-color: #2563eb;
+}
+
 /* Properties section */
 .properties {
     padding: 30px;
+}
+
+.properties h2 {
+    margin-bottom: 25px;
 }
 
 /* Container for property cards */
@@ -51,6 +142,11 @@ p {
     border-radius: 10px;
     overflow: hidden;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+
+.property-card:hover {
+    transform: translateY(-5px);
 }
 
 /* Property image */
@@ -79,13 +175,45 @@ p {
     border-radius: 5px;
     cursor: pointer;
 }
+
+.property-card button:hover {
+    background-color: #2563eb;
+}
+
+/* About section */
+#about {
+    padding: 30px;
+    background-color: white;
+}
+
+/* Footer */
+footer {
+    background-color: #1e3a5f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    color: white;
+    margin: 5px;
+}
+
 /* Responsive design for mobile phones */
 @media (max-width: 600px) {
 
     nav {
-        display: flex;
         flex-direction: column;
+        align-items: center;
         gap: 12px;
+    }
+
+    .hero-section {
+        padding: 25px 15px;
+    }
+
+    .hero-section h2 {
+        font-size: 23px;
     }
 
     .properties {
@@ -98,7 +226,16 @@ p {
 
     .property-card {
         width: 100%;
-        box-sizing: border-box;
+    }
+
+    .search-form {
+        flex-direction: column;
+        align-items: stretch;
+        margin: 10px auto 20px;
+    }
+
+    .search-form input {
+        width: 100%;
     }
 
     h1 {
@@ -109,40 +246,92 @@ p {
         font-size: 21px;
     }
 
+    #about {
+        padding: 20px;
+    }
 }
-/* Search form */
-.search-form {
-    background-color: white;
-    padding: 25px;
-    margin: 20px 30px;
-    border-radius: 10px;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    flex-wrap: wrap;
-}
-
-/* Input fields */
-.search-form input {
-    padding: 12px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    font-size: 14px;
-}
-
-/* Search button */
-.search-form button {
+/* View Details link styled as a button */
+.details-button {
+    display: inline-block;
     background-color: #1e3a5f;
     color: white;
-    padding: 12px 20px;
-    border: none;
+    text-decoration: none;
+    padding: 10px 15px;
     border-radius: 5px;
-    cursor: pointer;
 }
 
-/* Button hover effect */
-.search-form button:hover {
+.details-button:hover {
     background-color: #2563eb;
+}
+
+/* Property Details Page */
+.property-details {
+    background-color: white;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Property heading */
+.property-details h2 {
+    color: #1e3a5f;
+    font-size: 28px;
+}
+
+/* Property image */
+.property-details img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+/* Section headings */
+.property-details h3 {
+    color: #1e3a5f;
+    margin-top: 25px;
+}
+
+/* Amenities list */
+.property-details ul {
+    line-height: 2;
+    color: #444;
+}
+
+/* Interested button */
+.property-details button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.property-details button:hover {
+    background-color: #1e3a5f;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+    .property-details {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    .property-details h2 {
+        font-size: 23px;
+    }
+}
+.interested-active {
+    background-color: #dc2626;
+    color: white;
+}
+
+.interested-active:hover {
+    background-color: #b91c1c;
 }

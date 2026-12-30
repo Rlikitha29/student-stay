@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -8,61 +9,110 @@
 
 <body>
 
-    <h1>Welcome to Student Stay</h1>
-    <nav>
-        <a href="#">Home</a>
-        <a href="#">Properties</a>
-        <a href="#">About Us</a>
-        <a href="#">Contact</a>
-    </nav>
-    <h2>Find Your Perfect Student Home</h2>
-    <p>Find comfortable and affordable accommodation near your college.</p>
-    <p>
-    Affordable accommodation.<br>
-    Comfortable living.<br>
-    Better student life.
-    </p>
-    <form class="search-form">
-      <label for="city">Choose City:</label>
-      <input type="text" id="city" placeholder="Enter city">
+    <!-- Header -->
+    <header>
+        <h1>Welcome to Student Stay</h1>
 
-      <label for="budget">Maximum Budget:</label>
-      <input type="number" id="budget" placeholder="Enter budget">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="property_list.html">Properties</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
 
-      <button type="submit">Search PGs</button>
-    </form>
-  <section class="properties">
-    <h2>Featured Accommodations</h2>
+    <!-- Main Content -->
+    <main>
 
-    <div class="property-container">
+        <!-- Hero Section -->
+        <section class="hero-section" id="home">
+            <h2>Find Your Perfect Student Home</h2>
 
-        <div class="property-card">
-            <img src="images/pg1.jpg" alt="Green Valley PG room">
+            <p>
+                Find comfortable and affordable accommodation
+                near your college.
+            </p>
 
-            <div class="property-info">
-                <h3>Green Valley PG</h3>
-                <p>Location: Hyderabad</p>
-                <p>Rent: ₹6,000/month</p>
-                <p>Suitable for: Boys</p>
-                <button>View Details</button>
+            <p>
+                Affordable accommodation.<br>
+                Comfortable living.<br>
+                Better student life.
+            </p>
+        </section>
+
+        <!-- Search Section -->
+        <section class="search-section">
+           <form class="search-form" onsubmit="return false;"></form>
+                <label for="city">Choose City:</label>
+                <input type="text" id="city" placeholder="Enter city">
+
+                <label for="budget">Maximum Budget:</label>
+                <input type="number" id="budget" placeholder="Enter budget">
+
+                <button type="submit">Search PGs</button>
+
+            </form>
+        </section>
+
+        <!-- Featured Properties -->
+        <section class="properties" id="properties">
+
+            <h2>Featured Accommodations</h2>
+
+            <div class="property-container">
+
+                <article class="property-card">
+
+                    <img src="images/pg1.jpg" alt="Green Valley PG room">
+
+                    <div class="property-info">
+                        <h3>Green Valley PG</h3>
+                        <p>Location: Hyderabad</p>
+                        <p>Rent: ₹6,000/month</p>
+                        <p>Suitable for: Boys</p>
+                        <a href="property_detail.html" class="details-button">
+    View Details
+</a>
+                    </div>
+
+                </article>
+
+                <article class="property-card">
+
+                    <img src="images/pg2.jpg" alt="Sunshine Residency room">
+
+                    <div class="property-info">
+                        <h3>Sunshine Residency</h3>
+                        <p>Location: Hyderabad</p>
+                        <p>Rent: ₹7,500/month</p>
+                        <p>Suitable for: Girls</p>
+                        <a href="property_detail.html" class="details-button">
+    View Details
+</a>
+                    </div>
+
+                </article>
+
             </div>
-        </div>
+        </section>
 
-        <div class="property-card">
-            <img src="images/pg2.jpg" alt="Sunshine Residency room">
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Student Stay</h2>
+            <p>
+                Student Stay helps students find comfortable
+                and affordable accommodation near their colleges.
+            </p>
+        </section>
 
-            <div class="property-info">
-                <h3>Sunshine Residency</h3>
-                <p>Location: Hyderabad</p>
-                <p>Rent: ₹7,500/month</p>
-                <p>Suitable for: Girls</p>
-                <button>View Details</button>
-            </div>
-        </div>
+    </main>
 
-    </div>
-</section>
+    <!-- Footer -->
+    <footer id="contact">
+        <p>Contact Student Stay</p>
+        <p>&copy; 2026 Student Stay. All rights reserved.</p>
+    </footer>
+
 </body>
 </html>
 
- 
